@@ -1,0 +1,94 @@
+#details {
+    padding-top: 20px !important;
+    max-width: 300px !important;
+}
+#landing-page {
+    left: 300px !important;
+}
+
+.currency,
+[type="number"]{
+    font-size: 1.25em;
+    padding: 3px 0 2px 5px !important;
+    font-weight: bold;
+}
+
+
+
+input#price_value,
+input#member_price_value,
+input#strikethrough_price_value,
+select#price_currency {
+    margin-left: -40px;
+}
+
+
+
+
+
+#details {
+    height: 100vh;
+    position: fixed !important;
+    left: 0 !important;
+    top: 0 !important;
+    border-radius: 0;
+    border: 0;
+}
+
+#landing-page {
+    margin: 0 0 20px 0 !important;
+    border: 3px solid #009;
+    position: relative !important;
+    top: 0 !important;
+}
+
+/* Show submitted count */
+.pyOBye {
+    -webkit-text-fill-color: rgb(0, 0, 0) !important;
+    display: block !important;
+    background-color: transparent;
+    border-color: transparent;
+    
+    /* Fixed vao goc duoi */
+    position: fixed !important;
+    right: 0 !important;
+    bottom: 0 !important;
+    top: auto !important;
+    left: auto !important;
+    transform: translate(-10px, 10px);
+    pointer-events: none;
+}
+
+[aria-label="Button to unpin notifications dialog"], 
+[title="Answers failed to submit in this session"],
+[title="Answers in the process of being submitted in this session"] {
+    opacity: 0;
+    pointer-events: none;
+}
+
+.KBjsjc,
+.grMQGd {
+    border-right: 0;
+}
+
+::-webkit-scrollbar {
+  width: 10px !important;
+  height: 10px !important;
+}
+
+::-webkit-scrollbar-track {
+  background: #d5d5d5 !important;  
+}
+
+::-webkit-scrollbar-thumb {
+  background: #353535 !important;
+  border-radius: 1px !important;
+}
+
+#offer-data dd{
+    margin-left: 4px;
+}
+
+
+
+
